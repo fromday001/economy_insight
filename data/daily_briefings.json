@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:46:30+09:00",
+  "updatedAt": "2026-12-02T09:25:40+09:00",
   "marketSummary": {
     "nasdaq": {
       "val": "21,480.20",
@@ -57,6 +57,28 @@
     ]
   },
   "briefings": [
+    {
+      "id": "post-20261202-1",
+      "date": "2026-12-02",
+      "time": "09:25",
+      "category": "fed",
+      "categoryName": "미국 연준 / 금리",
+      "source": "센트럴경제",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qanRyZHVFWFYxSW8wN0E5cW9XcnVwRy1FaXNHU0pkUnRkc0ZBTE9IU0hIUTNKMjZxbzE2LUlJbWdPVlN3RE1xMDhyRVU5ZU10dVVFdk5FWkFMNE5RRHlYb0ZyM2E1MWfSAWpBVV95cUxPT2k5VTh3NzVHck4wVTI5TUFkNVNvNkVlY2RTS1hVNnZYVFVMaFZNVWphb1BNUGVlck4xS1duSVVGemQ3ZkJBQVlxWUxfekFSb3lwbFZjdTRWRE45Nk1CSl9hSk1IQUNJZXNB?oc=5",
+      "title": "[오늘의 이슈]미 금리 5% 다시 넘었는데 반도체 랠리 이어질까",
+      "bullets": [
+        "[오늘의 이슈]미 금리 5% 다시 넘었는데 반도체 랠리 이어질까 관련 글로벌 및 국내 시장 반응 집중 분석.",
+        "당일 거시경제 지표(환율 1,394.50원, 나스닥 +1.11%) 변동성 반영.",
+        "향후 기업 실적과 중앙은행 통화정책 경로에 미칠 파급 효과 주시."
+      ],
+      "takeaway": "금리 변동기에는 빚이 적고 이자 보상 능력이 우수한 가치주가 상대적으로 안전합니다. 지수 추종 ETF를 분할 매수하는 적립식 투자가 유리합니다.",
+      "marketSnapshot": {
+        "nasdaq": "+1.11%",
+        "kospi": "-0.47%",
+        "fx": "1,394.50원",
+        "us10y": "4.38%"
+      }
+    },
     {
       "id": "post-20261201-1",
       "date": "2026-12-01",
