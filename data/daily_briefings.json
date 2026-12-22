@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:40:01+09:00",
+  "updatedAt": "2026-12-22T12:36:22+09:00",
   "marketSummary": {
     "nasdaq": {
       "val": "21,480.20",
@@ -57,6 +57,28 @@
     ]
   },
   "briefings": [
+    {
+      "id": "post-20261222-3",
+      "date": "2026-12-22",
+      "time": "12:36",
+      "category": "fed",
+      "categoryName": "미국 연준 / 금리",
+      "source": "SBS Biz",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05MU5jVnhiUDVicndvSHQzRG9sVHJteE8ycVlObnNRRE9xQmxRR1Z0OEVYMnUxUlhBT0M1eHdVRnpDaXJjbkFxVE90WnEwUmQ2Sk440gFYQVVfeXFMUGNkenRGbVBYUGdoX2NyTUNzbHNGR0tHZ281WVEtTlZ4eDJJTDNtZmhwNGxUaHdDQ0lLa1RKY1haZ2pocVd1Tnk1eUNiRWc5OU4zRVdDalBPdg?oc=5",
+      "title": "2027년 글로벌 경제의 새로운 균형, 금리와 환율의 대전환 [증시타임]",
+      "bullets": [
+        "2027년 글로벌 경제의 새로운 균형, 금리와 환율의 대전환 [증시타임] 관련 글로벌 및 국내 시장 반응 집중 분석.",
+        "당일 거시경제 지표(환율 1,394.50원, 나스닥 +1.11%) 변동성 반영.",
+        "향후 기업 실적과 중앙은행 통화정책 경로에 미칠 파급 효과 주시."
+      ],
+      "takeaway": "금리 변동기에는 빚이 적고 이자 보상 능력이 우수한 가치주가 상대적으로 안전합니다. 지수 추종 ETF를 분할 매수하는 적립식 투자가 유리합니다.",
+      "marketSnapshot": {
+        "nasdaq": "+1.11%",
+        "kospi": "-0.47%",
+        "fx": "1,394.50원",
+        "us10y": "4.38%"
+      }
+    },
     {
       "id": "post-20261219-1",
       "date": "2026-12-19",
